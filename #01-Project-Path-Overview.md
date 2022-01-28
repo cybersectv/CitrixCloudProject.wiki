@@ -20,6 +20,10 @@ A dedicated Citrix Engineer is always advised.
 # Product/System Overview
 ## System Changes and end to end implementation
 
+- [x] Up to date Citrix Processes **Documents available here**
+
+•	Deliver a Standard Operating Procedure detailing the new process for Quarterly Citrix Agent Upgrades
+
 - [ ] Add new "Cloud Connector" Infrastructure with the Cloud Service
 
 •	This is addressed by implementing new infrastructure dubbed “connectors” that are able to run the required Citrix services via the Cloud Solution
@@ -38,10 +42,6 @@ A dedicated Citrix Engineer is always advised.
 
 •	Latest versions of the supported Citrix Software
 
-
-- [x] Up to date Citrix Processes **Documents available here**
-
-•	Deliver a Standard Operating Procedure detailing the new process for Quarterly Citrix Agent Upgrades
 
 
 - [ ] Decommission On-Premise Citrix Infrastructure
