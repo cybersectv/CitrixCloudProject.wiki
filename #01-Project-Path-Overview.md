@@ -10,10 +10,12 @@ _this document is in draft_
 This document lays out a generic Project Path with approximate timelines. Timelines should be changed in every case to suit each Company and should ultimately be revised by the Technical Engineers available to the Project
 
 ## Implementation Objectives
+
 Document Objective
 The objective of this document is to describe how the Project Working Group will execute on the technical implementation of the project deliverable(s) from development stage through to production.
+
 Wider Project Objective
-Bring the Citrix Platform into an appropriate (supportable AND maintanable) state.
+Bring the Citrix Platform into an appropriate (supportable) state.
 ## In Scope
 The Project Working Group has agreed these deliverables:
 New infrastructure to host Citrix Applications with Windows 2016
