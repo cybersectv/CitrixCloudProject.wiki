@@ -208,8 +208,8 @@ Title
 
 The Test Versions Team will look to rationalise and simplify the list of user groups that provide access to internal Test resources via Citrix.
 The following structure will be used to triage Citrix incidents within the Team:
-  
 
+<enter incident management model>
 
 
  
@@ -251,7 +251,7 @@ netstat -a -n
 • In the Citrix admin portal, this gives us the desired result
  
 
-# Back Out
+# Alternative Approaches
 The possibility of a back-out plan is complex with authorisation at multiple layers to allow a different technical approach to be actioned.
 # Endorsement
 
