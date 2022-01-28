@@ -1,4 +1,6 @@
 _this document is in draft_
+
+
  
 # Document comments and progress
 ## Milestone completion
@@ -7,35 +9,7 @@ _this document is in draft_
 
 # Introduction
 ## Background
-This document lays out a generic Project Path with approximate timelines. Timelines should be changed in every case to suit each Company and should ultimately be revised by the Technical Engineers available to the Project
-
-## Implementation Objectives
-
-Document Objective
-The objective of this document is to describe how the Project Working Group will execute on the technical implementation of the project deliverable(s) from development stage through to production.
-
-Wider Project Objective
-Bring the Citrix Platform into an appropriate (supportable) state.
-## In Scope
-The Project Working Group has agreed these deliverables:
-New infrastructure to host Citrix Applications with Windows 2016
-New infrastructure to connect to the Cloud Service with Windows 2016
-Improved supportability via comprehensive documentation
-Basic Application Launches to confirm no blockers would stop users accessing apps in the new Cloud service
-Test Versions Support to install applications for test teams. The following applications are included:
-List applications
-Note: Test Versions can be engaged to help or support with other Applications through BAU
-## Out of Scope
-## Communication Schedule
-A Project Update will be released regularly*
-
-Milestone Updates will be released regularly*
-
-The Project Manager is responsible for tracking progress against the above.
-
-# Key Rationale Items
-This section provides a list of items explaining the rationale behind major decisions taken during the project:
-
+This document lays out a generic Project Path with approximate timelines. Timelines should be changed in every case to suit each Company and should ultimately be revised as a collaborative deliverable from the Project Working Group.
  
 
 # Implementation Schedule
