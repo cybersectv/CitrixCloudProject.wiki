@@ -71,9 +71,11 @@ Title
 •	Risks for BAU and Projects using an unsupported On-Premise Platform
 
 •	Decrease the time spent troubleshooting
+
 •	Remove the associated overhead of On-Premise Infrastructure
 
 •	Improving the Citrix Support Lifecycle
+
 •	Simplify the user groups system
 
 The Test Versions Team will look to rationalise and simplify the list of user groups that provide access to internal Test resources via Citrix.
