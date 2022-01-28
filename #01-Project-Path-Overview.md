@@ -6,6 +6,13 @@ _this document is in draft_
 
 ## IT Support Model and Training
  
+# Alternative Approaches
+
+You should always review technical support models and establish whether Citrix is a technology that your technical staff can support
+A dedicated Citrix Engineer is always advised.
+
+- [ ] CyberArk Alero > https://www.cyberark.com/resources/videos/alero-remote-vendor-access
+- [ ] Parallels RAS > https://www.parallels.com/uk/products/ras/remote-application-server/
 
 # Milestone Highlights
 2022
@@ -13,7 +20,7 @@ _this document is in draft_
 # Product/System Overview
 ## System Changes and end to end implementation
 
-- [ ] Replace Back-End Infrastructure with the Cloud Service
+- [ ] Add new "Cloud Connector" Infrastructure with the Cloud Service
 
 •	This is addressed by implementing new infrastructure dubbed “connectors” that are able to run the required Citrix services via the Cloud Solution
 
@@ -32,7 +39,7 @@ _this document is in draft_
 •	Latest versions of the supported Citrix Software
 
 
-- [x] Up to date Citrix Processes Documents available here
+- [x] Up to date Citrix Processes **Documents available here**
 
 •	Deliver a Standard Operating Procedure detailing the new process for Quarterly Citrix Agent Upgrades
 
@@ -87,5 +94,4 @@ Yearly
 
  
 
-# Alternative Approaches
-The possibility of a back-out plan is complex with authorisation at multiple layers to allow a different technical approach to be actioned.					
+					
