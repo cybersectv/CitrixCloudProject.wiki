@@ -252,16 +252,4 @@ netstat -a -n
  
 
 # Alternative Approaches
-The possibility of a back-out plan is complex with authorisation at multiple layers to allow a different technical approach to be actioned.
-# Endorsement
-
-The Implementation Plan is endorsed on behalf of the Project’s Technical Working Group
-
-
-
-...............................................................         ......................................
-Project Owner				Date
-					
-................................................................        .......................................
-Project Manager	(Name)			Date
-							
+The possibility of a back-out plan is complex with authorisation at multiple layers to allow a different technical approach to be actioned.					
