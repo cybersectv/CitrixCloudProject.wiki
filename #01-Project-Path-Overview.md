@@ -28,6 +28,7 @@ Note: Test Versions can be engaged to help or support with other Applications th
 ## Out of Scope
 ## Communication Schedule
 A Project Update will be released regularly*
+
 Milestone Updates will be released regularly*
 
 The Project Manager is responsible for tracking progress against the above.
