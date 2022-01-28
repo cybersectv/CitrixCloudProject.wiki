@@ -7,20 +7,21 @@ _this document is in draft_
 
 # Introduction
 ## Background
-The current versions of Citrix in the Test Versions (TEST VERSIONS) Estate have no vendor support and the Citrix Upgrade Project was setup with the goal of delivering supported versions of the Citrix software.
+The approach laid out below deals with uplifting Citrix to the latest Cloud version from the 7x series.
 
-The software used in Test is at a different version to the software in UAT, although both are out of date for vendor support.
-Test Version: 7.15
-UAT Version: 7.6
+e.g. Test Version: 7.15
 
-The Windows software is also out of date on the underlying infrastructure, again, UAT is further behind than Test.
-Windows Server version in Test: Windows 2012 R2
-Windows Server version in UAT: Windows 2008 R2
+e.g. UAT Version: 7.6
 
-Options were evaluated by our Citrix SME and the agreed option among stakeholders was to undertake a partial move to the Citrix Cloud Platform.
+Options can be evaluated by your Citrix SME and the agreed option among stakeholders was to deliver the Cloud version of the Citrix Platform: Citrix Virtual Apps and Desktops.
 
-This involved provisioning back-end infrastructure in the Cloud while setting up new infrastructure that would remain hosted On-Premise. Part of this solution also involved delivering infrastructure that connects us securely to the Cloud backend so that services can run and Citrix can operate correctly.
+There are multiple options that may be chosen
 
+[option 1] provisioning new middle-man infrastructure that securely connects your internal Citrix Infrastructure with Citrix Cloud.
+
+* Cloud Connectors x2 [Latest Windows Preferred]
+* Keep existing StoreFront Servers x2
+* In the 'Manage Delivery Controllers' option within StoreFront, add the FQDN of your host <hostname.domain.com>
 ## Implementation Objectives
 Document Objective
 The objective of this document is to describe how the Project Working Group will execute on the technical implementation of the project deliverable(s) from development stage through to production.
@@ -52,108 +53,157 @@ This section provides a list of items explaining the rationale behind major deci
 
 January Patch Tuesday	12th	13th	14th
 
-dd/mm/yy task
+* dd/mm/yy task
 
-dd/mm/yy task
+* dd/mm/yy task
 
-dd/mm/yy task
+* dd/mm/yy task
 	
 
 February Patch Tuesday	8th	9th	10th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
 	
 	
 March Patch Tuesday	9th	10th	11th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
 	
 
 April Patch Tuesday	13th	14th	15th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+	
+
 
 
 May Patch Tuesday	11th	12th	13th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
 
 
 June Patch Tuesday	15th	16th	17th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
 
 
 July Patch Tuesday	10th	11th	12th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
 
 
 August Patch Tuesday	13th	14th	15th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
 
 
 September Patch Tuesday	14th	15th	16th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
 
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
  
 October	Patch Tuesday 		12th	13th	14th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
 
  
 November Patch Tuesday	9th	10th	11th
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
 
  
 December
-• dd/mm/yy task
-• dd/mm/yy task
-• dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
+
+* dd/mm/yy task
 
 # Product/System Overview
 ## System Changes – Hybrid (Interim) Solution
 
 Replace Back-End Infrastructure with the Cloud Service
+
 •	This is addressed by implementing new “connector” servers that are able to run the required Citrix services via the Cloud Solution
 
 Upgrade Servers that host the Portals (StoreFront Servers)
+
 •	Upgrade to atleast 1912 CU3
+
 •	This allows us to run the existing On-Premise site AND the Cloud Service in parallel to allow for a smooth migration with minimal disruption to normal services
 
 Up to date Citrix Infrastructure
+
 •	Windows Server 2016 as the standard level for the Windows Operating System
+
 •	Latest versions of the supported Citrix Software
 
 Up to date Citrix Processes
+
 •	Deliver a Standard Operating Procedure detailing the new process for Quarterly Citrix Agent Upgrades
 
 Decommission On-Premise Citrix Infrastructure
+
 •	Decommission at a point in time when the Cloud Solution is identified as operational, supportable and maintainable by the IT Support Team.
+
 ## System Changes – Introduction of the Cloud URLs
 
 Title
+
 •	Detail
+
 •	Detail
 
 
 
 ## Impacts of Changes to Customers
 
-New links to access the new 
+•	New links to access the new Cloud URLs [not required if you continue to use internal StoreFront Servers
+
+•	Detail
+
 •	The Quarterly Upgrades will require short periods of downtime during business hours.
 # Implementation Objectives
 ## Addressing Existing Risks
@@ -193,8 +243,23 @@ Significance:
 This is the only current  solution that currently fulfils the above requirement
 
 ## Technical Constraints
-Due to the configuration of the Active Directory system used to manage Test accounts, servers utilising Citrix must briefly communicate with a service only available on Production DC’s. This is a brief period of communication to connect the Citrix agents to the Cloud Service. This is otherwise known as “registration” – without this, nothing can be delivered on the Citrix platform
+Due to the configuration of the internal systems, there must be some communication with a service. This communication allows a critical Citrix process called "registration" and completes the onboarding of the infrastructure into Citrix. This brief communication establishes connections between the [internal] Citrix agents and the [external] Cloud services. 
+
+Without this, Citrix resources will fail to work indefinitely.
 This does not equate to or contribute to the detriment of sound security principles.
+
+To mitigate against this, a simple check is possible within Active Directory to confirm that port 3268 can communicate with the all the Citrix Clients
+
+In the event there is a firewall involved
+
+• We have open port 3268 to communicate
+
+• Run the following command in cmd prompt (as administrator)
+
+netstat -a -n
+
+• In the Citrix admin portal, this gives us the desired result
+ 
 
 # Back Out
 The possibility of a back-out plan is complex with authorisation at multiple layers to allow a different technical approach to be actioned.
