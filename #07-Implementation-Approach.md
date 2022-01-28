@@ -26,7 +26,7 @@ There are multiple options that may be chosen
 Document Objective
 The objective of this document is to describe how the Project Working Group will execute on the technical implementation of the project deliverable(s) from development stage through to production.
 Wider Project Objective
-Bring the Citrix Platform into an appropriate (supportable AND maintanable) state.
+Bring the Citrix Platform into an appropriate (supportable) state.
 ## In Scope
 The Project Working Group has agreed these deliverables:
 New infrastructure to host Citrix Applications with Windows 2016
